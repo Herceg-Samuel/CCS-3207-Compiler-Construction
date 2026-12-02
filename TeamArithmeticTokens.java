@@ -1,4 +1,4 @@
-// Output created by jacc on Wed Dec 02 13:26:07 EAT 2026
+// Output created by jacc on Wed Dec 02 13:46:27 EAT 2026
 
 interface TeamArithmeticTokens {
     int ENDINPUT = 0;
